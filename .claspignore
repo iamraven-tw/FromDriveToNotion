@@ -1,0 +1,17 @@
+# 不要同步到 Apps Script 的檔案
+
+# Git
+.git/**
+.gitignore
+
+# Node
+node_modules/**
+package.json
+package-lock.json
+
+# 文件
+README.md
+*.md
+
+# 其他
+.DS_Store

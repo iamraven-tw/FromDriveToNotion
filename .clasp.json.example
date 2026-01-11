@@ -1,0 +1,37 @@
+# .clasp.json 範例
+
+此檔案用於 CLASP（Command Line Apps Script Projects）開發時使用。
+
+**請勿直接使用此範例檔案**，需要替換為你自己的專案資訊。
+
+## 如何建立
+
+### 方式 1：Clone 現有專案
+
+```bash
+clasp login
+clasp clone <YOUR_SCRIPT_ID>
+```
+
+### 方式 2：建立新專案
+
+```bash
+clasp login
+clasp create --type standalone --title "GoogleDriveToNotion"
+```
+
+執行後會自動產生 `.clasp.json` 檔案。
+
+## 檔案格式
+
+```json
+{
+  "scriptId": "YOUR_SCRIPT_ID_HERE",
+  "rootDir": ""
+}
+```
+
+## 注意事項
+
+- ⚠️ `.clasp.json` 已列入 `.gitignore`，不會被推送到 GitHub
+- ⚠️ `scriptId` 是你的專案識別碼，請勿公開分享

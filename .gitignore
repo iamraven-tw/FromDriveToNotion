@@ -1,0 +1,24 @@
+# Google Apps Script 相關
+.clasp.json
+.clasprc.json
+
+# Node.js
+node_modules/
+package-lock.json
+
+# 作業系統
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 個人設定檔案（避免洩漏敏感資訊）
+config.local.js
+
+# 日誌
+*.log
